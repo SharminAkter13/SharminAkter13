@@ -57,9 +57,13 @@
 
 | Project | Description | Tech |
 |-------|------------|------|
-| **[TalentStream-Laravel+React](https://github.com/SharminAkter13/talentstream)** | A talent management & job-related platform | Laravel, PHP, MySQL |
-| **[Donation Management System](https://github.com/SharminAkter13/donation_management_system)** | A system to manage donations and donors | PHP, MySQL, Bootstrap |
-| **[TalentStream-Laravel Projects](https://github.com/SharminAkter13/laravel-projects)** | Collection of Laravel practice & mini projects | Laravel |
+| **[TalentStream-Laravel+React](https://github.com/SharminAkter13/talentstream)** | A dynamic job portal system for  talent management & job-related platform | Laravel | React | PHP | MySQL | Bootstrap 5 |
+Javascript | jQuery | Ajax | Postman |
+| **[Donation Management System](https://github.com/SharminAkter13/donation_management_system)** | A system to manage donations and donors | PHP | MySQL | Bootstrap
+5 | Javascript | jQuery | Ajax |
+| **[TalentStream-Laravel Projects](https://github.com/SharminAkter13/laravel-projects)** |  A dynamic job portal system connecting job seekers
+and employers | Laravel | PHP | MySQL |
+Bootstrap 5 | Javascript | jQuery | Ajax | Postman |
 
 👉 View all repositories 👉 **[GitHub Profile](https://github.com/SharminAkter13?tab=repositories)**
 
