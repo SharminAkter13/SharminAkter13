@@ -56,16 +56,10 @@
 ## 📂 Featured Projects  
 
 | Project | Description | Tech |
-|-------|------------|------|
-| **[TalentStream-Laravel+React](https://github.com/SharminAkter13/talentstream)** | A dynamic job portal system for  talent management & job-related platform | Laravel , React , PHP , MySQL , Bootstrap 5 ,
-Javascript , jQuery , Ajax , Postman |
-|-------|------------|------|
-| **[Donation Management System](https://github.com/SharminAkter13/donation_management_system)** | A system to manage donations and donors | PHP , MySQL , Bootstrap
-5 , Javascript , jQuery , Ajax |
-|-------|------------|------|
-| **[TalentStream-Laravel Projects](https://github.com/SharminAkter13/laravel-projects)** |  A dynamic job portal system connecting job seekers
-and employers | Laravel , PHP , MySQL ,
-Bootstrap 5 , Javascript , jQuery , Ajax , Postman |
+|--------|------------|------|
+| **[TalentStream – Laravel + React](https://github.com/SharminAkter13/talentstream)** | A dynamic job portal system for talent management and job-related activities | Laravel, React, PHP, MySQL, Bootstrap 5, JavaScript, jQuery, Ajax, Postman |
+| **[Donation Management System](https://github.com/SharminAkter13/donation_management_system)** | A system to manage donations and donors efficiently | PHP, MySQL, Bootstrap 5, JavaScript, jQuery, Ajax |
+| **[TalentStream – Laravel Projects](https://github.com/SharminAkter13/laravel-projects)** | A dynamic job portal system connecting job seekers and employers | Laravel, PHP, MySQL, Bootstrap 5, JavaScript, jQuery, Ajax, Postman |
 
 👉 View all repositories 👉 **[GitHub Profile](https://github.com/SharminAkter13?tab=repositories)**
 
